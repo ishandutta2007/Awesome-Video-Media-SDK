@@ -182,3 +182,7 @@ Star the repo if you find it useful!
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - Real-time video and media SDK deployments involving recording, transcription, or biometric video streams must comply with privacy and consent laws (GDPR, HIPAA, BIPA, etc.).
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Video-Media-SDK&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Video-Media-SDK&type=date&legend=top-left)
