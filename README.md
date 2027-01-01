@@ -186,3 +186,9 @@ Star the repo if you find it useful!
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Video-Media-SDK&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Video-Media-SDK&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Video-Media-SDK**! If you found this curated list helpful, please **star, fork, and share** the repository with fellow video engineers and developers.
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
