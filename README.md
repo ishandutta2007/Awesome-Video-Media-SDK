@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Video Media SDK - Real-Time Video SDKs, WebRTC SFUs &amp; Media Pipelines" width="100%" />
+</p>
+
 # Awesome-Video-Media-SDK
 
 ## Top Video Media SDK & WebRTC Ecosystem
