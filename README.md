@@ -42,77 +42,20 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Twilio Video Media SDK](https://twilio.com)**  
-
-  Programmable real-time video SDKs for JavaScript, iOS, and Android providing WebRTC room management, bandwidth profile controls, and network quality APIs.
-
-
-
-- **[Agora](https://agora.io)**  
-
-  Global real-time engagement (RTE) video SDK powered by Software-Defined Real-Time Network (SD-RTN) for ultra-low-latency interactive video and live broadcasting.
-
-
-
-- **[Daily.co](https://daily.co)**  
-
-  Developer-friendly WebRTC video and audio APIs offering prebuilt UI components, custom client SDKs, cloud recording, and real-time transcription.
-
-
-
-- **[LiveKit Cloud](https://livekit.io)**  
-
-  Managed global WebRTC mesh infrastructure delivering sub-100ms video, multi-codec simulcast, and native multimodal AI agent integration.
-
-
-
-- **[100ms](https://100ms.live)**  
-
-  Live video and audio conferencing SDK featuring role-based track permissions, HLS live streaming fallback, and cross-platform mobile/web toolkits.
-
-
-
-- **[Vonage Video API (formerly OpenTok)](https://vonage.com)**  
-
-  Enterprise WebRTC platform supporting multiparty video sessions, cloud compositing/archiving, SIP interconnect, and fine-grained media stream controls.
-
-
-
-- **[Zoom Video SDK](https://zoom.us)**  
-
-  Customizable developer SDK exposing Zoom's core raw audio/video data streams, HD video rendering, and virtual background engine without the standard Zoom UI.
-
-
-
-- **[Dyte](https://dyte.io)**  
-
-  Modular live video and voice SDK providing customizable UI kits, core media APIs, plugins, and interactive livestreaming for web and mobile apps.
-
-
-
-- **[Mux](https://mux.com)**  
-
-  Developer-first video infrastructure platform specializing in real-time low-latency live streaming, instant on-demand encoding, and video QoE analytics.
-
-
-
-- **[Dolby.io](https://dolby.io)**  
-
-  Real-time streaming and communications SDK featuring sub-second WebRTC delivery (Millicast), spatial audio processing, and dynamic video quality adaptation.
-
-
-
-- **[Amazon Chime SDK](https://amazon.com)**  
-
-  AWS-managed real-time communications SDK enabling developers to add WebRTC video, audio, screen share, and PSTN calling directly into applications.
-
-
-
-- **[Stream Video SDK](https://getstream.io)**  
-
-  Edge-accelerated real-time video calling and livestreaming SDKs for React, React Native, Flutter, iOS, and Android with built-in SFU routing.
+| Product | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Twilio Video Media SDK](https://twilio.com)** | Programmable real-time video SDKs for JS, iOS, and Android with WebRTC room management and network quality APIs. | $0.004/participant-min | Promotional trial credits on sign-up (no permanent free tier) |
+| **[Agora](https://agora.io)** | Global real-time engagement (RTE) video SDK powered by SD-RTN for ultra-low-latency interactive video and broadcasting. | $3.99/1k HD video mins ($0.99/1k audio) | 10,000 free mins/mo |
+| **[Daily.co](https://daily.co)** | Developer-friendly WebRTC video and audio APIs with prebuilt UI components, cloud recording, and transcription. | $0.004/participant-min | 10,000 free participant-mins/mo (no CC required) |
+| **[LiveKit Cloud](https://livekit.io)** | Managed global WebRTC mesh infrastructure delivering sub-100ms video, simulcast, and multimodal AI agent integration. | $50/mo (Ship plan) or ~$0.01/agent-min | 1,000 agent session mins/mo + $2.50 inference credits |
+| **[100ms](https://100ms.live)** | Live video and audio conferencing SDK featuring role-based track permissions, HLS fallback, and mobile/web toolkits. | $0.004/participant-min | 10,000 video mins/mo + 10,000 HLS viewer mins/mo |
+| **[Vonage Video API](https://vonage.com)** | Enterprise WebRTC platform supporting multiparty video sessions, cloud compositing/archiving, and SIP interconnect. | $0.0041/participant-min | 100,000 free mins one-time trial (75k video + 25k add-ons) |
+| **[Zoom Video SDK](https://zoom.us)** | Customizable developer SDK exposing Zoom's raw audio/video streams, HD rendering, and virtual background engine. | Universal Credits (~$100/mo add-ons) | 20 free Universal Credits/mo on Zoom Build |
+| **[Dyte (Cloudflare)](https://dyte.io)** | Modular live video and voice SDK (now Cloudflare RealtimeKit) with customizable UI kits, plugins, and livestreaming. | $0.004/user-min ($0.001/audio-min) | 10,000 free participant-mins/mo |
+| **[Mux](https://mux.com)** | Developer-first video infrastructure for low-latency live streaming, instant on-demand encoding, and QoE analytics. | $0.001/delivered-min (+ encoding/storage) | 100,000 free delivered mins/mo (up to 10 stored assets) |
+| **[Dolby.io](https://dolby.io)** | Real-time streaming and communications SDK featuring sub-second WebRTC delivery (Millicast) and spatial audio. | $0.0045+/participant-min | $50 starting credit (no CC) + 50 GB/mo streaming bandwidth |
+| **[Amazon Chime SDK](https://amazon.com)** | AWS-managed real-time communications SDK for WebRTC video, audio, screen share, and PSTN calling. | $0.0017/attendee-min (audio) + video tiers | AWS Free Tier sandbox credits (pay-as-you-go for production) |
+| **[Stream Video SDK](https://getstream.io)** | Edge-accelerated real-time video calling and livestreaming SDKs for React, Flutter, iOS, and Android. | $0.75/1k SD mins ($1.50/1k HD mins) | $100/mo in free usage credits (no CC required) |
 
 
 
