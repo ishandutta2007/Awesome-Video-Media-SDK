@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Video Media SDK and real-time video CPaaS market is estimated at **$15B–$20B+** in 2026–2027, driven by telehealth, interactive live streaming, remote collaboration, and multimodal AI video agents. The sector is **moderately fragmented**: hyperscalers and enterprise CPaaS incumbents (AWS, Zoom, Twilio, Vonage) hold significant enterprise share, while specialized WebRTC and AI-native infrastructure providers (LiveKit, Agora, Daily.co, Mux, 100ms) compete aggressively on sub-second latency, developer ergonomics, and usage-based pricing.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
