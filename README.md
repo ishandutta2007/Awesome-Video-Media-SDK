@@ -4,7 +4,7 @@
 
 # Awesome-Video-Media-SDK
 
-## Top Video Media SDK & WebRTC Ecosystem
+## 🎥 Top Video Media SDK & WebRTC Ecosystem
 
 **Curated List of Programmable Video SaaS Platforms & Open-Source WebRTC / Media Pipeline Projects**  
 *Focused on Real-Time Video SDKs, WebRTC SFUs/MCUs, Low-Latency Streaming (WHIP/WHEP, LL-HLS), Media Pipelines & Multimodal AI Video Agents*  
@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Video Media SDK and real-time video CPaaS market is estimated at **$15B–$20B+** in 2026–2027, driven by telehealth, interactive live streaming, remote collaboration, and multimodal AI video agents. The sector is **moderately fragmented**: hyperscalers and enterprise CPaaS incumbents (AWS, Zoom, Twilio, Vonage) hold significant enterprise share, while specialized WebRTC and AI-native infrastructure providers (LiveKit, Agora, Daily.co, Mux, 100ms) compete aggressively on sub-second latency, developer ergonomics, and usage-based pricing.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +61,7 @@ The global Video Media SDK and real-time video CPaaS market is estimated at **$1
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[OBS Studio (libobs)](https://github.com/obsproject/obs-studio)** [![GitHub stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=social&color=white)](https://github.com/obsproject/obs-studio/stargazers)  
   Open-source video recording and live streaming engine featuring `libobs` compositing, hardware encoding, and native WebRTC WHIP output support.
@@ -141,7 +141,7 @@ The global Video Media SDK and real-time video CPaaS market is estimated at **$1
 - **[str0m](https://github.com/algesten/str0m)** [![GitHub stars](https://img.shields.io/github/stars/algesten/str0m?style=social&color=white)](https://github.com/algesten/str0m/stargazers)  
   Sans-I/O WebRTC implementation written in pure Rust designed for deterministic, high-performance custom video media servers and clients.
 
-### Additional Strong Open-Source Options
+### 🧩 Additional Strong Open-Source Options
 
 - **[Google libwebrtc](https://webrtc.googlesource.com/src)** for the reference C++ WebRTC engine underlying Chromium, Android, and iOS native video SDKs.
 
@@ -151,7 +151,7 @@ The global Video Media SDK and real-time video CPaaS market is estimated at **$1
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -169,7 +169,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
