@@ -65,141 +65,87 @@ The global Video Media SDK and real-time video CPaaS market is estimated at **$1
 
 ## Open-Source GitHub Projects
 
-
-
-- **[LiveKit Server & Client SDKs](https://github.com)**  
-
-  Modern, end-to-end open-source WebRTC stack written in Go with official SDKs for JavaScript, Swift, Kotlin, Flutter, React, Unity, Rust, and Python.
-
-
-
-- **[mediasoup](https://github.com)**  
-
-  Cutting-edge C++ and Node.js/Rust WebRTC SFU library designed for building scalable, multi-party video conferencing and live broadcasting backends.
-
-
-
-- **[Janus WebRTC Server](https://github.com)**  
-
-  General-purpose, modular open-source WebRTC server written in C with plugins for video rooms, SFU/MCU mixing, SIP gateways, and RTSP streaming.
-
-
-
-- **[Pion WebRTC](https://github.com)**  
-
-  Pure Go implementation of the WebRTC API widely used for building custom video media servers, edge gateways, and real-time AI video pipelines.
-
-
-
-- **[Jitsi Videobridge & lib-jitsi-meet](https://github.com)**  
-
-  Battle-tested open-source WebRTC SFU and JavaScript media SDK powering high-scale multiparty video conferencing with simulcast and bandwidth estimation.
-
-
-
-- **[GStreamer](https://github.com)**  
-
-  Industry-standard open-source multimedia framework for constructing complex real-time video capture, transcoding, WebRTC (`webrtcbin`), and streaming pipelines.
-
-
-
-- **[FFmpeg](https://github.com)**  
-
-  Foundational open-source audio/video processing suite (`libavcodec`, `libavformat`, `libavfilter`) powering encoding, decoding, and streaming across almost all media SDKs.
-
-
-
-- **[MediaMTX (formerly rtsp-simple-server)](https://github.com)**  
-
-  Zero-dependency, ready-to-use real-time media server and proxy supporting WebRTC (WHIP/WHEP), RTSP, RTMP, HLS, and SRT ingestion and playback.
-
-
-
-- **[SRS (Simple Realtime Server)](https://github.com)**  
-
-  High-efficiency open-source real-time video server supporting WebRTC, RTMP, HLS, SRT, and GB28181 for ultra-low-latency live streaming.
-
-
-
-- **[OvenMediaEngine](https://github.com)**  
-
-  Sub-second latency open-source streaming server ingesting RTMP/SRT/WebRTC and delivering via WebRTC (WHEP) and Low-Latency HLS (LL-HLS).
-
-
-
-- **[Ant Media Server (Community Edition)](https://github.com)**  
-
-  Open-source real-time streaming engine supporting adaptive WebRTC publishing and playback alongside RTMP and HLS workflows.
-
-
-
-- **[Kurento Media Server](https://github.com)**  
-
-  Open-source WebRTC media server providing built-in computer vision filters, augmented reality overlays, group communications, and media recording.
-
-
-
-- **[Galene](https://github.com)**  
-
-  Lightweight, easy-to-deploy open-source videoconferencing server (SFU) written in Go with built-in simulcast, recording, and low resource overhead.
-
-
-
-- **[MiroTalk SFU](https://github.com)**  
-
-  Open-source WebRTC real-time video conferencing platform built atop `mediasoup` with multi-camera, screen sharing, and turnkey deployment.
-
-
-
-- **[libdatachannel](https://github.com)**  
-
-  Standalone, lightweight C/C++ implementation of WebRTC Data Channels, WebRTC Media Transport (SRTP), and WebSockets for embedded and native apps.
-
-
-
-- **[str0m](https://github.com)**  
-
-  Sans-I/O WebRTC implementation written in pure Rust designed for deterministic, high-performance custom video media servers and clients.
-
-
-
-- **[aiortc](https://github.com)**  
-
-  Python library for WebRTC and ORTC built on `asyncio` and `PyAV`, ideal for connecting real-time video streams directly to Python AI/ML vision models.
-
-
-
-- **[Flutter-WebRTC](https://github.com)**  
-
-  Cross-platform open-source WebRTC plugin enabling native hardware-accelerated video calling across Android, iOS, macOS, Windows, Linux, and Web.
-
-
-
-- **[React-Native-WebRTC](https://github.com)**  
-
-  Open-source WebRTC module bringing standardized `RTCPeerConnection` and `MediaStream` APIs to iOS and Android React Native applications.
-
-
-
-- **[OBS Studio (libobs)](https://github.com)**  
-
+- **[OBS Studio (libobs)](https://github.com/obsproject/obs-studio)** [![GitHub stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=social&color=white)](https://github.com/obsproject/obs-studio/stargazers)  
   Open-source video recording and live streaming engine featuring `libobs` compositing, hardware encoding, and native WebRTC WHIP output support.
 
+- **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** [![GitHub stars](https://img.shields.io/github/stars/FFmpeg/FFmpeg?style=social&color=white)](https://github.com/FFmpeg/FFmpeg/stargazers)  
+  Foundational open-source audio/video processing suite (`libavcodec`, `libavformat`, `libavfilter`) powering encoding, decoding, and streaming across almost all media SDKs.
 
+- **[SRS (Simple Realtime Server)](https://github.com/ossrs/srs)** [![GitHub stars](https://img.shields.io/github/stars/ossrs/srs?style=social&color=white)](https://github.com/ossrs/srs/stargazers)  
+  High-efficiency open-source real-time video server supporting WebRTC, RTMP, HLS, SRT, and GB28181 for ultra-low-latency live streaming.
+
+- **[LiveKit Server & Client SDKs](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+  Modern, end-to-end open-source WebRTC stack written in Go with official SDKs for JavaScript, Swift, Kotlin, Flutter, React, Unity, Rust, and Python.
+
+- **[MediaMTX (formerly rtsp-simple-server)](https://github.com/bluenviron/mediamtx)** [![GitHub stars](https://img.shields.io/github/stars/bluenviron/mediamtx?style=social&color=white)](https://github.com/bluenviron/mediamtx/stargazers)  
+  Zero-dependency, ready-to-use real-time media server and proxy supporting WebRTC (WHIP/WHEP), RTSP, RTMP, HLS, and SRT ingestion and playback.
+
+- **[Pipecat](https://github.com/pipecat-ai/pipecat)** [![GitHub stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social&color=white)](https://github.com/pipecat-ai/pipecat/stargazers)  
+  Open-source Python framework for building real-time voice and multimodal conversational AI agents over WebRTC video/audio streams.
+
+- **[Pion WebRTC](https://github.com/pion/webrtc)** [![GitHub stars](https://img.shields.io/github/stars/pion/webrtc?style=social&color=white)](https://github.com/pion/webrtc/stargazers)  
+  Pure Go implementation of the WebRTC API widely used for building custom video media servers, edge gateways, and real-time AI video pipelines.
+
+- **[coturn](https://github.com/coturn/coturn)** [![GitHub stars](https://img.shields.io/github/stars/coturn/coturn?style=social&color=white)](https://github.com/coturn/coturn/stargazers)  
+  Production-grade open-source TURN and STUN server essential for NAT traversal and reliable peer-to-peer WebRTC media relay.
+
+- **[WebRTC Samples](https://github.com/webrtc/samples)** [![GitHub stars](https://img.shields.io/github/stars/webrtc/samples?style=social&color=white)](https://github.com/webrtc/samples/stargazers)  
+  Official collection of small, focused WebRTC JavaScript code samples demonstrating `getUserMedia`, `RTCPeerConnection`, and data channels.
+
+- **[Janus WebRTC Server](https://github.com/meetecho/janus-gateway)** [![GitHub stars](https://img.shields.io/github/stars/meetecho/janus-gateway?style=social&color=white)](https://github.com/meetecho/janus-gateway/stargazers)  
+  General-purpose, modular open-source WebRTC server written in C with plugins for video rooms, SFU/MCU mixing, SIP gateways, and RTSP streaming.
+
+- **[mediasoup](https://github.com/versatica/mediasoup)** [![GitHub stars](https://img.shields.io/github/stars/versatica/mediasoup?style=social&color=white)](https://github.com/versatica/mediasoup/stargazers)  
+  Cutting-edge C++ and Node.js/Rust WebRTC SFU library designed for building scalable, multi-party video conferencing and live broadcasting backends.
+
+- **[aiortc](https://github.com/aiortc/aiortc)** [![GitHub stars](https://img.shields.io/github/stars/aiortc/aiortc?style=social&color=white)](https://github.com/aiortc/aiortc/stargazers)  
+  Python library for WebRTC and ORTC built on `asyncio` and `PyAV`, ideal for connecting real-time video streams directly to Python AI/ML vision models.
+
+- **[React-Native-WebRTC](https://github.com/react-native-webrtc/react-native-webrtc)** [![GitHub stars](https://img.shields.io/github/stars/react-native-webrtc/react-native-webrtc?style=social&color=white)](https://github.com/react-native-webrtc/react-native-webrtc/stargazers)  
+  Open-source WebRTC module bringing standardized `RTCPeerConnection` and `MediaStream` APIs to iOS and Android React Native applications.
+
+- **[Ant Media Server (Community Edition)](https://github.com/ant-media/Ant-Media-Server)** [![GitHub stars](https://img.shields.io/github/stars/ant-media/Ant-Media-Server?style=social&color=white)](https://github.com/ant-media/Ant-Media-Server/stargazers)  
+  Open-source real-time streaming engine supporting adaptive WebRTC publishing and playback alongside RTMP and HLS workflows.
+
+- **[Flutter-WebRTC](https://github.com/flutter-webrtc/flutter-webrtc)** [![GitHub stars](https://img.shields.io/github/stars/flutter-webrtc/flutter-webrtc?style=social&color=white)](https://github.com/flutter-webrtc/flutter-webrtc/stargazers)  
+  Cross-platform open-source WebRTC plugin enabling native hardware-accelerated video calling across Android, iOS, macOS, Windows, Linux, and Web.
+
+- **[GStreamer](https://github.com/GStreamer/gstreamer)** [![GitHub stars](https://img.shields.io/github/stars/GStreamer/gstreamer?style=social&color=white)](https://github.com/GStreamer/gstreamer/stargazers)  
+  Industry-standard open-source multimedia framework for constructing complex real-time video capture, transcoding, WebRTC (`webrtcbin`), and streaming pipelines.
+
+- **[GPAC / MP4Box](https://github.com/gpac/gpac)** [![GitHub stars](https://img.shields.io/github/stars/gpac/gpac?style=social&color=white)](https://github.com/gpac/gpac/stargazers)  
+  Open-source multimedia framework for packaging, CMAF/LL-HLS segmentation, streaming, and container manipulation.
+
+- **[OvenMediaEngine](https://github.com/AirenSoft/OvenMediaEngine)** [![GitHub stars](https://img.shields.io/github/stars/AirenSoft/OvenMediaEngine?style=social&color=white)](https://github.com/AirenSoft/OvenMediaEngine/stargazers)  
+  Sub-second latency open-source streaming server ingesting RTMP/SRT/WebRTC and delivering via WebRTC (WHEP) and Low-Latency HLS (LL-HLS).
+
+- **[MiroTalk SFU](https://github.com/miroslavpejic85/mirotalksfu)** [![GitHub stars](https://img.shields.io/github/stars/miroslavpejic85/mirotalksfu?style=social&color=white)](https://github.com/miroslavpejic85/mirotalksfu/stargazers)  
+  Open-source WebRTC real-time video conferencing platform built atop `mediasoup` with multi-camera, screen sharing, and turnkey deployment.
+
+- **[Jitsi Videobridge & lib-jitsi-meet](https://github.com/jitsi/jitsi-videobridge)** [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-videobridge?style=social&color=white)](https://github.com/jitsi/jitsi-videobridge/stargazers)  
+  Battle-tested open-source WebRTC SFU and JavaScript media SDK powering high-scale multiparty video conferencing with simulcast and bandwidth estimation.
+
+- **[Kurento Media Server](https://github.com/Kurento/kurento-media-server)** [![GitHub stars](https://img.shields.io/github/stars/Kurento/kurento-media-server?style=social&color=white)](https://github.com/Kurento/kurento-media-server/stargazers)  
+  Open-source WebRTC media server providing built-in computer vision filters, augmented reality overlays, group communications, and media recording.
+
+- **[libdatachannel](https://github.com/paullouisageneau/libdatachannel)** [![GitHub stars](https://img.shields.io/github/stars/paullouisageneau/libdatachannel?style=social&color=white)](https://github.com/paullouisageneau/libdatachannel/stargazers)  
+  Standalone, lightweight C/C++ implementation of WebRTC Data Channels, WebRTC Media Transport (SRTP), and WebSockets for embedded and native apps.
+
+- **[Broadcast Box](https://github.com/Glimesh/broadcast-box)** [![GitHub stars](https://img.shields.io/github/stars/Glimesh/broadcast-box?style=social&color=white)](https://github.com/Glimesh/broadcast-box/stargazers)  
+  Pure-Go WebRTC WHIP/WHEP sub-second live broadcasting server built on Pion WebRTC.
+
+- **[OpenVidu](https://github.com/OpenVidu/openvidu)** [![GitHub stars](https://img.shields.io/github/stars/OpenVidu/openvidu?style=social&color=white)](https://github.com/OpenVidu/openvidu/stargazers)  
+  Developer-friendly videoconferencing platform wrapping LiveKit/Kurento with simplified REST APIs and frontend web components.
+
+- **[Galene](https://github.com/jech/galene)** [![GitHub stars](https://img.shields.io/github/stars/jech/galene?style=social&color=white)](https://github.com/jech/galene/stargazers)  
+  Lightweight, easy-to-deploy open-source videoconferencing server (SFU) written in Go with built-in simulcast, recording, and low resource overhead.
+
+- **[str0m](https://github.com/algesten/str0m)** [![GitHub stars](https://img.shields.io/github/stars/algesten/str0m?style=social&color=white)](https://github.com/algesten/str0m/stargazers)  
+  Sans-I/O WebRTC implementation written in pure Rust designed for deterministic, high-performance custom video media servers and clients.
 
 ### Additional Strong Open-Source Options
 
-
-
-- **[Google libwebrtc](https://googlesource.com)** for the reference C++ WebRTC engine underlying Chromium, Android, and iOS native video SDKs.
-
-- **[WhisperLive / Pipecat](https://github.com)** for pairing real-time WebRTC video/audio streams with multimodal conversational AI agents.
-
-- **[OpenVidu](https://github.com)** for a developer-friendly platform wrapping LiveKit/Kurento with simplified REST APIs and frontend web components.
-
-- **[Broadcast Box](https://github.com)** for a pure-Go WebRTC WHIP/WHEP sub-second live broadcasting server built on Pion.
-
-- **[GPAC / MP4Box](https://github.com)** for open-source multimedia packaging, CMAF/LL-HLS segmentation, and container manipulation.
+- **[Google libwebrtc](https://webrtc.googlesource.com/src)** for the reference C++ WebRTC engine underlying Chromium, Android, and iOS native video SDKs.
 
 
 
