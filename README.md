@@ -1,18 +1,12 @@
 # Awesome-Video-Media-SDK
 
-## Top Video Media SDK Ecosystem
+## Top Video Media SDK & WebRTC Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Real-Time Video SDKs, WebRTC SFUs/MCUs, Low-Latency Streaming, Media Pipelines & Programmable Video*  
-
+**Curated List of Programmable Video SaaS Platforms & Open-Source WebRTC / Media Pipeline Projects**  
+*Focused on Real-Time Video SDKs, WebRTC SFUs/MCUs, Low-Latency Streaming (WHIP/WHEP, LL-HLS), Media Pipelines & Multimodal AI Video Agents*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Video Media SDKs**. These tools enable developers to embed ultra-low-latency live video conferencing, interactive broadcasting, screen sharing, spatial audio, simulcast/SVC adaptive bitrates, and real-time media processing into web, mobile, desktop, and AI applications.
+This repository tracks the leading **SaaS Video Media SDK platforms** and **open-source WebRTC & multimedia projects**. These tools enable developers to embed ultra-low-latency live video conferencing, interactive broadcasting, screen sharing, spatial audio, simulcast/SVC adaptive bitrates, and real-time media processing into web, mobile, desktop, and AI applications.
 
 
 
